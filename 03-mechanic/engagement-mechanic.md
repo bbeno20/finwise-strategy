@@ -19,6 +19,6 @@ _____
 
 ## Why it drives retention
 
-This mechanic brings FinWise users back because nobody wants to get caught in the red come February. Checking in weekly and watching the buffer fill up turns the forecast into a habit, and the more they've saved, the harder it is to walk away.
+This mechanic brings FinWise users back because nobody wants to get caught in the red come February. Checking in weekly and watching the buffer fill up turns the forecast into a habit, and the more they've saved, the harder it is to walk away. Once February's covered, the bar rolls over to the next dip the 12-month forecast spots, so there's always a loss to protect against and a reason to keep checking in.
 
 _____
