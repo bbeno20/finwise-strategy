@@ -4,13 +4,13 @@
 
 ## The mechanic
 
-**Behavior it reinforces:** A new user connects their bank account and sees a breakdown of where their money's going, plus a forecast of what they're likely to profit and lose over the next year.
+**Behavior it reinforces:** A user checks their spending breakdown and 12-month forecast each week to see where their money's going and how they're tracking.
 
 **How often:** Weekly
 
 **Mechanic:** Progress Bar
 
-- **Trigger:** A weekly notification: you're 60% of the way to your February buffer.
+- **Trigger:** A weekly notification: you're 40% of the way to your February buffer.
 - **Action:** They open FinWise and check their spending and buffer progress.
 - **Reward:** They see the bar fill up as they get closer to covering February.
 - **Investment:** Each week they set money aside into the buffer, so the more they save, the more they want to keep going.
