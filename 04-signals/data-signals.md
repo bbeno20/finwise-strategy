@@ -22,7 +22,7 @@ _____
 **Metric patterns:**
 
 - **Trial-to-Paid Conversion Rate:** Ceiling
-- **Financial Modeling Feature Usage %:** Ceiling
+- **Financial Modeling Feature Usage %:** Unclear
 - **Get Started Import Feature Usage %:** Ceiling
 - **Average Session Duration:** Cliff
 - **Average Sessions Per User:** Unclear
