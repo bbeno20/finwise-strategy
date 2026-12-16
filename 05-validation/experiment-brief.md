@@ -4,27 +4,32 @@
 
 ## Method
 
-_The test design (A/B, Multi-Armed Bandit, Holdout, Geo or Switchback) and why it fits your hypothesis._
+**Method:** A/B Test
+
+**Why:** This method fits because we're testing one clear change, the weekly buffer check-in, and we can randomly split trial users. That gives a clean read on whether it actually makes them stick around and pay.
 
 _____
 
 ## Hypothesis + primary metric
 
-_If we change X for Y users, we expect to see Z._
+If we show a weekly progress bar toward their February buffer for new trial users, in their first week, we expect to see more users move money into their buffer, and trial-to-paid conversion goes up.
 
-_Your primary metric and your success threshold._
+**Primary metric:** Users who move money into their buffer in their first week.
+
+**Success threshold:** A 20% increase in users who move money into their buffer, versus the group without the bar.
 
 _____
 
 ## Guardrail + read date
 
-- **Guardrail:** _the metric that must not get worse, and by how much._
-- **Read date:** _when you'll read the results, set before you start._
+- **Guardrail:** Early trial cancellations must not rise by more than 5%.
+- **Read date:** 60 days after launch, no earlier.
 
 _____
 
 ## Next moves
 
-_Your next move if it clears your threshold, and if it doesn't._
+- **If it clears your threshold:** Roll it out to all trial users.
+- **If it doesn't:** Roll it back, check whether it caused early cancellations, then try a different way to get users acting on their forecast.
 
 _____
