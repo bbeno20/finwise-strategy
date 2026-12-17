@@ -26,8 +26,11 @@ _____
 ## Memo
 
 To: FinWise Leadership Team
+
 From: Senior PM
+
 Date: December 17, 2026
+
 Re: Move the paywall to the weekly buffer check-in
 
 Recommendation
