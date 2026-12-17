@@ -44,6 +44,7 @@ Only 2% of trial users become paying customers, and 60% of those customers leave
 What changes
 
 Free: Users keep their spending breakdown and 12-month forecast after the trial.
+
 Paid: The weekly buffer check-in, where users stop looking at their money and start acting on it.
 
 Why this is right for us now
